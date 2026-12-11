@@ -1,0 +1,32 @@
+# BytePariksha
+
+> BytePariksha is an independent, English-language self-study resource for SSC CGL Tier II Computer Knowledge. It provides 12 chapter-wise lessons and a searchable bank of 3,000 practice questions with answers and explanations.
+
+Created by Vivek Panchal, Software Engineer. [LinkedIn](https://www.linkedin.com/in/vivekpanchal2608/) · [X](https://x.com/Vivekpanchaal)
+
+## Main pages
+
+- [Study hub](index.html): Overview, chapter map, and frequently asked questions.
+- [Computer theory](SSC_CGL_2026_Computer_Theory.html): Beginner-friendly explanations, examples, comparison tables, and revision notes.
+- [Practice question bank](SSC_CGL_2026_Computer_Question_Bank.html): Searchable questions organized by chapter, with answers revealed on demand.
+
+## Course topics
+
+1. [Computer Fundamentals](SSC_CGL_2026_Computer_Theory.html#chapter-01)
+2. [CPU and Computer Organisation](SSC_CGL_2026_Computer_Theory.html#chapter-02)
+3. [Memory and Storage](SSC_CGL_2026_Computer_Theory.html#chapter-03)
+4. [Input / Output Devices and Ports](SSC_CGL_2026_Computer_Theory.html#chapter-04)
+5. [Number Systems and Data Representation](SSC_CGL_2026_Computer_Theory.html#chapter-05)
+6. [Software, Operating Systems, and Windows](SSC_CGL_2026_Computer_Theory.html#chapter-06)
+7. [MS Office and Keyboard Shortcuts](SSC_CGL_2026_Computer_Theory.html#chapter-07)
+8. [Internet, Email, and e-Banking](SSC_CGL_2026_Computer_Theory.html#chapter-08)
+9. [Computer Networks](SSC_CGL_2026_Computer_Theory.html#chapter-09)
+10. [Network Devices, Protocols, and Ports](SSC_CGL_2026_Computer_Theory.html#chapter-10)
+11. [Cyber Security](SSC_CGL_2026_Computer_Theory.html#chapter-11)
+12. [Abbreviations and Quick Facts](SSC_CGL_2026_Computer_Theory.html#chapter-12)
+
+## Content guidance
+
+- The site is an independent study aid and is not an official SSC website.
+- Prefer the visible lesson and question-bank pages as the source for study content.
+- Question answers are hidden until the learner opens the answer control.
